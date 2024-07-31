@@ -51,7 +51,7 @@ websockets==12.0
 pip3 install -r requirements.txt
 ```
 
-> 如果没有nodejs环境会报错，需要安装[nodejs](https://nodejs.org/zh-cn).
+> 如果没有nodejs环境会报错`execjs._exceptions.ProgramError: SyntaxError: 缺少 ')' `，需要安装[nodejs](https://nodejs.org/zh-cn).
 
 ## 启动
 
